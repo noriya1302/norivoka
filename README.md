@@ -80,8 +80,10 @@ Planned work, in no fixed release order.
 
 ## Licensing
 
-The maintainer is reviewing MIT licensing for original application code. This README does not grant permission to reuse the code.
+The [MIT License](LICENSE) applies only to original application code owned by `noriya1302`. This includes the HTML structure, CSS and JavaScript logic in `index.html`, the web app manifest, the service worker and original server and automation code. Keep the copyright and license notice with any copies or substantial portions of that code.
 
-Study content is separate from the application code. This includes textbook passages, translations, questions, explanations and vocabulary collections, whether bundled, embedded in the page or loaded remotely. Check the rights for each source before copying or redistributing it.
+**Outside the MIT grant**
 
-The mascot, icons, screenshots and other artwork are separate from the code. [Pretendard](docs/licenses/Pretendard.txt) is distributed under the SIL Open Font License 1.1. Third-party software remains under its respective licenses.
+- **Study materials and datasets** — Textbook passages, translations, vocabulary collections, questions, answers and explanations are excluded, even when embedded in an HTML or JavaScript file. This includes the study content in `grammar.v92.js` and `passages.ec7ea7475a.js`, as well as remotely loaded sets. Check each source’s terms before reuse.
+- **Visual assets** — The mascot, branding, icons, screenshots and other artwork are excluded.
+- **Fonts and third-party code** — Their own licenses apply. [Pretendard](docs/licenses/Pretendard.txt) uses the SIL Open Font License 1.1.
